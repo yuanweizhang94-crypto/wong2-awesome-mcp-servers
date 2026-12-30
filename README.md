@@ -285,6 +285,7 @@ Official integrations are maintained by companies building production ready MCP 
 - **[Xero](https://github.com/XeroAPI/xero-mcp-server)** - Interact with the accounting data in your business using our official MCP server
 - **[XRAY](https://github.com/srijanshukla18/xray)** - Progressive code-intelligence server: lets AI assistants map structure, fuzzy-find symbols, and assess change-impact across Python, JS/TS, and Go codebases (powered by `ast-grep`)
 - **[YepCode](https://github.com/yepcode/mcp-server-js)** - Execute any LLM-generated code in the [YepCode](https://yepcode.io) secure and scalable sandbox environment and create your own MCP tools using JavaScript or Python, with full support for NPM and PyPI packages
+- **[YWave Global Studio](https://github.com/yuanweizhang94-crypto/ywave-ai-video-mcp)** - Hosted 16-tool Streamable HTTP MCP server (`https://studio.imzyw.com/api/mcp`) and browser Infinite Canvas for multi-shot AI video generation (Seedance 2.6 Native 1080P, MAGI 2.5, HappyWan 45s, Kling 4.5) with 1-click CapCut (`.zip`) and Premiere/DaVinci (`.fcpxml`) timeline export.
 - **[Zapier](https://zapier.com/mcp)** - Connect your AI Agents to 8,000 apps instantly.
 - **[Zenable](https://docs.zenable.io/integrations/mcp/getting-started)** - Clean up sloppy AI code and prevent vulnerabilities
 - **[ZenML](https://github.com/zenml-io/mcp-zenml)** - Interact with your MLOps and LLMOps pipelines through your [ZenML](https://www.zenml.io) MCP server

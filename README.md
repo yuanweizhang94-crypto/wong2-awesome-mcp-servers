@@ -552,6 +552,8 @@ A growing set of community-developed and maintained servers demonstrates various
 - **[xctools](https://github.com/nzrsky/xctools-mcp-server)** - 🍎 MCP server for Xcode's xctrace, xcrun, xcodebuild.
 - **[YouTube](https://github.com/anaisbetts/mcp-youtube)** - Fetch YouTube subtitles
 - **[Yuga Planner](https://github.com/blackopsrepl/yuga-planner)** - AI Task schedule planning with LLamaIndex and Timefold: breaks down a task description and schedules it around an existing calendar
+- **[YWave Global Studio MCP](https://github.com/yuanweizhang94-crypto/ywave-ai-video-mcp)** - Hosted 16-tool Streamable HTTP MCP (`https://studio.imzyw.com/api/mcp`) and local stdio server (`npx -y ywave-ai-video-mcp`) for AI video Infinite Canvas workflows across Seedance 2.6, HappyWan 45s & Kling 4.5, with direct CapCut/Jianying and DaVinci Resolve FCPXML export.
+- **[Jianying / CapCut Draft MCP](https://github.com/imzyw/jianying-capcut-draft-mcp)** - Zero-dependency MIT MCP server (`npx -y jianying-capcut-draft-mcp`) that scans local AI video, image, audio and SRT assets and compiles multi-track Jianying/CapCut 5.x/6.x drafts plus DaVinci Resolve/Premiere FCPXML timelines.
 
 ## Clients
 
